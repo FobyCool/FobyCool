@@ -1,5 +1,5 @@
 {
- "key": "45eddabe",
+ "key": "cddaedd",
  "stars": 0,
  "contributions": 30,
  "repos": 8,
@@ -117,9 +117,13 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
