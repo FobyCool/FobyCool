@@ -14,8 +14,6 @@
 
 <a href="https://github.com/FobyCool/Palaziks_kernel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-palaziks-kernel-dark.svg"><img src="assets/project-palaziks-kernel-light.svg" width="49%" alt="Palaziks_kernel"></picture></a>&nbsp;<a href="https://github.com/FobyCool/LSPromise-Build"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lspromise-build-dark.svg"><img src="assets/project-lspromise-build-light.svg" width="49%" alt="LSPromise-Build"></picture></a>
 
-<a href="https://github.com/FobyCool/Better-Il2CppDumper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-better-il2cppdumper-dark.svg"><img src="assets/project-better-il2cppdumper-light.svg" width="49%" alt="Better-Il2CppDumper"></picture></a>&nbsp;<a href="https://github.com/FobyCool/BioWebsite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-biowebsite-dark.svg"><img src="assets/project-biowebsite-light.svg" width="49%" alt="BioWebsite"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="Активность на GitHub"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Стрик"></picture>

@@ -1,8 +1,8 @@
 {
- "key": "9abd571b",
+ "key": "3661b971",
  "stars": 0,
- "contributions": 30,
- "repos": 8,
+ "contributions": 23,
+ "repos": 5,
  "followers": 0,
  "languages": [
   [
@@ -12,10 +12,6 @@
   [
    "C",
    25957
-  ],
-  [
-   "HTML",
-   24617
   ]
  ],
  "days": [
@@ -97,9 +93,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -120,15 +120,6 @@
    "fork": true,
    "stars": 1,
    "language": "C",
-   "topics": []
-  },
-  {
-   "name": "revanced-spotify-module",
-   "url": "https://github.com/FobyCool/revanced-spotify-module",
-   "text": "Extensive ReVanced builder. Builds both modules and APKs. Updated daily.",
-   "fork": true,
-   "stars": 0,
-   "language": "Shell",
    "topics": []
   },
   {
@@ -156,24 +147,6 @@
    "fork": true,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "BioWebsite",
-   "url": "https://github.com/FobyCool/BioWebsite",
-   "text": "My website bio source code and some media for it.",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "Better-Il2CppDumper",
-   "url": "https://github.com/FobyCool/Better-Il2CppDumper",
-   "text": "Using Zygisk to dump il2cpp data at runtime",
-   "fork": true,
-   "stars": 0,
-   "language": "C",
    "topics": []
   },
   {
